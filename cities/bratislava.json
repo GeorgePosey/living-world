@@ -1,0 +1,25 @@
+{
+  "name": "Bratislava",
+  "place": "Bratislava Region, Slovakia",
+  "country": "SK",
+  "lat": 48.1438,
+  "lon": 17.1082,
+  "tz": "Europe/Bratislava",
+  "added": "2026-12-13",
+  "projects": [
+    {
+      "title": "Living Bratislava",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/backyMacky/my-bratislava",
+      "maintainers": [
+        {
+          "github": "backyMacky"
+        }
+      ],
+      "summary": "A live 3D miniature of Bratislava on the Danube with BTS/VIE aircraft, Danube riverboats and SHMÚ gauges, 194 bikeshare docks, European rain radar, air quality, and real-time weather.",
+      "image": "images/bratislava.jpg",
+      "added": "2026-12-13"
+    }
+  ]
+}
