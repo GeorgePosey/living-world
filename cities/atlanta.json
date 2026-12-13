@@ -1,0 +1,26 @@
+{
+  "name": "Atlanta",
+  "place": "Georgia, United States",
+  "country": "US",
+  "lat": 33.749,
+  "lon": -84.388,
+  "tz": "America/New_York",
+  "added": "2026-12-13",
+  "projects": [
+    {
+      "title": "Living Atlanta",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/Shubhs0411/living-atlanta",
+      "maintainers": [
+        {
+          "name": "Shubham Deshmukh",
+          "github": "Shubhs0411"
+        }
+      ],
+      "summary": "A live 3D Atlanta: MARTA trains and buses, flights into Hartsfield-Jackson, the real sky, and music spots from Georgia Tech to Centennial Olympic Park.",
+      "image": "images/atlanta.jpg",
+      "added": "2026-12-13"
+    }
+  ]
+}
