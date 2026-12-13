@@ -39,24 +39,27 @@ const group = (status, title) => { const l = cities.filter((c) => c.status === s
 
 const data = JSON.stringify({ cities }).replace(/</g, '\\u003c');
 const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Living World', description: WHAT, url: SITE + '/', author: { '@type': 'Person', name: BY.name, url: BY.url } }).replace(/</g, '\\u003c');
+// The head and body tags are written out, and the description and picture each carry a name as well as a property: link-preview
+// crawlers (LinkedIn's among them) do not all infer the head or read og: properties alone, and fall back to text from the list.
 const shot = existsSync(join(out, 'img/social.jpg'));
 // the same family as Living Boston's icon: its dark square, its sea blue and its gold
 const icon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317202a'/%3E%3Ccircle cx='16' cy='16' r='9.5' fill='none' stroke='%235d93a6' stroke-width='2'/%3E%3Ccircle cx='12.5' cy='12.5' r='3' fill='%23e9c98c'/%3E%3C/svg%3E";
 
 writeFileSync(join(out, 'index.html'), `<!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Living World</title>
-<meta name="description" content="${e(WHAT)}">
 <link rel="canonical" href="${SITE}/">
 <meta name="author" content="${e(BY.name)}">
 <meta property="og:site_name" content="Living World">
 <meta property="og:title" content="Living World">
-<meta property="og:description" content="${e(WHAT)}">
+<meta name="description" property="og:description" content="${e(WHAT)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${SITE}/">
-${shot ? `<meta property="og:image" content="${SITE}/img/social.jpg">
+${shot ? `<meta name="image" property="og:image" content="${SITE}/img/social.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A globe at night with points of light on the places people have built">
 <meta name="twitter:card" content="summary_large_image">
@@ -70,6 +73,8 @@ ${shot ? `<meta property="og:image" content="${SITE}/img/social.jpg">
 <link rel="preload" href="${v('fonts/newsreader-latin-500-normal.woff2').split('?')[0]}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${v('style.css')}">
 <noscript><link rel="stylesheet" href="${v('plain.css')}"></noscript>
+</head>
+<body>
 <header class="mast">
 <h1>Living World</h1>
 <p class="lede">${e(WHAT)}</p>
@@ -118,6 +123,7 @@ ${group('wanted', 'Wanted')}
 <p class="credit">Earth imagery: NASA Blue Marble and Black Marble</p>
 <script type="application/json" id="data">${data}</script>
 <script type="module" src="${v('globe.js')}"></script>
+</body>
 </html>
 `);
 console.log(`dist/ written: ${cities.length} places (${n('live')} live, ${n('building')} being built, ${n('wanted')} wanted)`);
