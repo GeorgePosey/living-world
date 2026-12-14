@@ -1,0 +1,27 @@
+{
+  "name": "Berlin",
+  "place": "Berlin, Germany",
+  "country": "DE",
+  "lat": 52.52,
+  "lon": 13.405,
+  "tz": "Europe/Berlin",
+  "added": "2026-12-14",
+  "projects": [
+    {
+      "title": "Living Berlin",
+      "kind": "living",
+      "status": "live",
+      "url": "https://living-berlin.pages.dev",
+      "repo": "https://github.com/serboba/living-berlin",
+      "maintainers": [
+        {
+          "name": "Servet Bora Bayraktar",
+          "github": "serboba",
+          "url": "https://www.linkedin.com/in/servet-bora-bayraktar/"
+        }
+      ],
+      "summary": "A live 3D Berlin where U-Bahn, S-Bahn, trams and buses move on VBB timetables and delays, with rain radar, planes, bikes and river levels.",
+      "added": "2026-12-14"
+    }
+  ]
+}
