@@ -5,5 +5,38 @@
   "lat": 43.6532,
   "lon": -79.3832,
   "tz": "America/Toronto",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "projects": [
+    {
+      "title": "Living Toronto",
+      "kind": "living",
+      "status": "live",
+      "url": "https://living-toronto.onrender.com",
+      "repo": "https://github.com/KVishal1012/living-toronto",
+      "maintainers": [
+        {
+          "name": "Koushik Vishal Annamalai",
+          "github": "KVishal1012"
+        }
+      ],
+      "summary": "Toronto with live TTC buses and streetcars, flights into Pearson and Billy Bishop, ships on Lake Ontario, Bike Share docks and the CN Tower lit to tonight's schedule.",
+      "image": "https://living-toronto.onrender.com/media/social.jpg",
+      "added": "2026-12-18"
+    },
+    {
+      "title": "Living Toronto",
+      "kind": "living",
+      "status": "live",
+      "url": "https://livingtoronto.dev",
+      "repo": "https://github.com/Sharmat1508/living-toronto",
+      "maintainers": [
+        {
+          "name": "Tanya Sharma",
+          "github": "Sharmat1508"
+        }
+      ],
+      "summary": "Toronto's open data as a city: TTC buses and streetcars at their live positions, flights, island ferries, Bike Share docks, weather alerts and a plain-English activity feed.",
+      "added": "2026-12-18"
+    }
+  ]
 }

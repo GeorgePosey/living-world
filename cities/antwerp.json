@@ -1,0 +1,25 @@
+{
+  "name": "Antwerp",
+  "place": "Flanders, Belgium",
+  "country": "BE",
+  "lat": 51.2194,
+  "lon": 4.4025,
+  "tz": "Europe/Brussels",
+  "added": "2026-12-18",
+  "projects": [
+    {
+      "title": "Living Antwerp",
+      "kind": "living",
+      "status": "live",
+      "url": "https://antwerp.eysr.be",
+      "maintainers": [
+        {
+          "name": "Peter Eysermans"
+        }
+      ],
+      "summary": "Antwerp and the Scheldt from Hoboken to Zandvliet, with live buses, trams and trains, Velo stations, ships in the port, bridges and locks, aircraft and weather.",
+      "image": "https://antwerp.eysr.be/media/social.jpg",
+      "added": "2026-12-18"
+    }
+  ]
+}

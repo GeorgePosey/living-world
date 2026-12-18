@@ -1,0 +1,26 @@
+{
+  "name": "Islamabad",
+  "place": "Islamabad Capital Territory, Pakistan",
+  "country": "PK",
+  "lat": 33.6844,
+  "lon": 73.0479,
+  "tz": "Asia/Karachi",
+  "added": "2026-12-18",
+  "projects": [
+    {
+      "title": "Living Islamabad",
+      "kind": "living",
+      "status": "live",
+      "url": "https://living-islamabad.pages.dev",
+      "repo": "https://github.com/Maryam-amjad4/living-islamabad",
+      "maintainers": [
+        {
+          "name": "Maryam Farooq",
+          "github": "Maryam-amjad4"
+        }
+      ],
+      "summary": "Islamabad and the Margalla Hills in miniature, with forecast weather, buses on their schedules and simulated traffic, built without a paid API.",
+      "added": "2026-12-18"
+    }
+  ]
+}

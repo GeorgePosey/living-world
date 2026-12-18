@@ -1,0 +1,25 @@
+{
+  "name": "Zürich",
+  "place": "Switzerland",
+  "country": "CH",
+  "lat": 47.3769,
+  "lon": 8.5417,
+  "tz": "Europe/Zurich",
+  "added": "2026-12-18",
+  "projects": [
+    {
+      "title": "Zürich Live",
+      "kind": "living",
+      "status": "live",
+      "url": "https://live.altehelvetia.ch",
+      "maintainers": [
+        {
+          "name": "Sammy Dave"
+        }
+      ],
+      "summary": "A miniature Zürich on the city's open data: live planes, VBZ trams and buses, 52,000 buildings from the city's 3D roof model and a time slider back to 1800.",
+      "image": "https://live.altehelvetia.ch/media/social.jpg",
+      "added": "2026-12-18"
+    }
+  ]
+}
