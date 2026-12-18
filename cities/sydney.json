@@ -18,6 +18,21 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "title": "Living Sydney",
+      "kind": "living",
+      "status": "live",
+      "url": "https://living-sydney-459895990600.australia-southeast1.run.app",
+      "repo": "https://github.com/pchoudhury007/living-sydney-3dmap",
+      "maintainers": [
+        {
+          "name": "Pranjal Choudhury",
+          "github": "pchoudhury007"
+        }
+      ],
+      "summary": "Sydney Harbour out to Parramatta, with live ferries, trains, buses, light rail, aircraft and vessels, plus traffic cameras, tides, air quality and bushfire incidents.",
+      "added": "2026-12-18"
     }
   ]
 }

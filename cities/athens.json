@@ -1,0 +1,26 @@
+{
+  "name": "Athens",
+  "place": "Attica, Greece",
+  "country": "GR",
+  "lat": 37.9838,
+  "lon": 23.7275,
+  "tz": "Europe/Athens",
+  "added": "2026-12-18",
+  "projects": [
+    {
+      "title": "Living Athens",
+      "kind": "living",
+      "status": "live",
+      "url": "https://living-athens.georgekiritsis.com",
+      "repo": "https://github.com/GeorgeKiritsis/Living-Athens",
+      "maintainers": [
+        {
+          "name": "Georgios Kyritsis",
+          "github": "GeorgeKiritsis"
+        }
+      ],
+      "summary": "Central Athens with live aircraft, OASA buses and trolleybuses, metro and trams on the STASY timetable, radar weather and the Acropolis lit at night.",
+      "added": "2026-12-18"
+    }
+  ]
+}

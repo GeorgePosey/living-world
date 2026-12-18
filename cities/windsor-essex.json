@@ -15,6 +15,7 @@
       "repo": "https://github.com/anshuldotsite/living-windsor-essex",
       "maintainers": [{ "github": "anshuldotsite" }],
       "summary": "Windsor-Essex as a live map, with the border bridges, tunnel waits, Transit Windsor buses, planes and the Detroit River.",
+      "image": "https://livingwindsor.anshul.site/media/social.jpg",
       "added": "2026-12-13"
     }
   ]

@@ -17,7 +17,23 @@
         { "github": "KVishal1012", "name": "KVishal1012" }
       ],
       "summary": "A live 3D miniature of Toronto driven by TTC transit, Bike Share, RESCU cameras, Lake Ontario gauges and Environment Canada.",
+      "image": "https://living-toronto.onrender.com/media/social.jpg",
       "added": "2026-12-15"
+    },
+    {
+      "title": "Living Toronto",
+      "kind": "living",
+      "status": "live",
+      "url": "https://livingtoronto.dev",
+      "repo": "https://github.com/Sharmat1508/living-toronto",
+      "maintainers": [
+        {
+          "name": "Tanya Sharma",
+          "github": "Sharmat1508"
+        }
+      ],
+      "summary": "Toronto's open data as a city: TTC buses and streetcars at their live positions, flights, island ferries, Bike Share docks, weather alerts and a plain-English activity feed.",
+      "added": "2026-12-18"
     }
   ]
 }

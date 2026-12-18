@@ -1,0 +1,25 @@
+{
+  "name": "Bristol",
+  "place": "England, United Kingdom",
+  "country": "GB",
+  "lat": 51.4545,
+  "lon": -2.5879,
+  "tz": "Europe/London",
+  "added": "2026-12-18",
+  "projects": [
+    {
+      "title": "Living Bristol",
+      "kind": "living",
+      "status": "live",
+      "url": "https://livingbristol.nicheclever.co.uk",
+      "maintainers": [
+        {
+          "name": "Jacob Bettany",
+          "url": "https://www.nicheclever.co.uk"
+        }
+      ],
+      "summary": "A miniature Bristol built from LiDAR and open mapping data, with live weather, tides and aircraft, city tours and a directory of more than 5,000 places.",
+      "added": "2026-12-18"
+    }
+  ]
+}

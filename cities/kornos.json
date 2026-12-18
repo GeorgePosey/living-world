@@ -1,0 +1,25 @@
+{
+  "name": "Kornos",
+  "place": "Larnaca District, Cyprus",
+  "country": "CY",
+  "lat": 34.9217,
+  "lon": 33.3956,
+  "tz": "Asia/Nicosia",
+  "added": "2026-12-18",
+  "projects": [
+    {
+      "title": "Kornos in 3D",
+      "kind": "related",
+      "status": "live",
+      "url": "https://mariosmsk.github.io/kornos/",
+      "maintainers": [
+        {
+          "name": "Marios Kyriakou",
+          "github": "mariosmsk"
+        }
+      ],
+      "summary": "An interactive 3D map of the village of Kornos: its streets, landmarks and churches, its pottery tradition, more than 2,000 street photos, live weather and a game.",
+      "added": "2026-12-18"
+    }
+  ]
+}

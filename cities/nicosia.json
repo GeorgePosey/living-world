@@ -1,0 +1,25 @@
+{
+  "name": "Nicosia",
+  "place": "Cyprus",
+  "country": "CY",
+  "lat": 35.1856,
+  "lon": 33.3823,
+  "tz": "Asia/Nicosia",
+  "added": "2026-12-18",
+  "projects": [
+    {
+      "title": "Living Nicosia",
+      "kind": "living",
+      "status": "live",
+      "url": "https://nicosia.abasis.ai",
+      "maintainers": [
+        {
+          "name": "Igor Akimov"
+        }
+      ],
+      "summary": "The divided capital in miniature, with the Venetian walls and both sides of the Green Line.",
+      "image": "https://nicosia.abasis.ai/media/social.jpg",
+      "added": "2026-12-18"
+    }
+  ]
+}

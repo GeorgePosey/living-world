@@ -1,0 +1,25 @@
+{
+  "name": "Bentonville",
+  "place": "Arkansas, United States",
+  "country": "US",
+  "lat": 36.3729,
+  "lon": -94.2088,
+  "tz": "America/Chicago",
+  "added": "2026-12-18",
+  "projects": [
+    {
+      "title": "Ride Bentonville",
+      "kind": "living",
+      "status": "live",
+      "url": "https://www.ridebentonville.com",
+      "maintainers": [
+        {
+          "name": "Ryan Laird"
+        }
+      ],
+      "summary": "A 3D trail map of Bentonville: the mountain bike trails, the town square and the Ozark hills between them, with real terrain, trees, sun and weather.",
+      "image": "https://ridebentonville.com/media/social.jpg",
+      "added": "2026-12-18"
+    }
+  ]
+}
