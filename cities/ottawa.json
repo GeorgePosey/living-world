@@ -1,0 +1,26 @@
+{
+  "name": "Ottawa",
+  "place": "Ontario, Canada",
+  "country": "CA",
+  "lat": 45.4215,
+  "lon": -75.6972,
+  "tz": "America/Toronto",
+  "added": "2026-12-16",
+  "projects": [
+    {
+      "title": "Living Ottawa",
+      "kind": "living",
+      "status": "live",
+      "url": "https://azadhamid.github.io/living-ottawa/",
+      "repo": "https://github.com/azadhamid/living-ottawa",
+      "maintainers": [
+        {
+          "name": "Hamid Azad",
+          "github": "azadhamid"
+        }
+      ],
+      "summary": "Explore Parliament Hill, the Rideau Canal and ByWard Market in a 3D model of Ottawa and Gatineau with simulated road traffic.",
+      "added": "2026-12-16"
+    }
+  ]
+}
