@@ -10,9 +10,10 @@
     {
       "title": "Living Windsor-Essex",
       "kind": "living",
-      "status": "building",
+      "status": "live",
+      "url": "https://livingwindsor.anshul.site",
       "repo": "https://github.com/anshuldotsite/living-windsor-essex",
-      "maintainers": [{ "name": "Anshul Karande", "github": "anshuldotsite", "url": "https://www.anshul.site" }],
+      "maintainers": [{ "github": "anshuldotsite" }],
       "summary": "Windsor-Essex as a live map, with the border bridges, tunnel waits, Transit Windsor buses, planes and the Detroit River.",
       "added": "2026-12-13"
     }
