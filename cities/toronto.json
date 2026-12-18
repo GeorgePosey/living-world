@@ -14,14 +14,11 @@
       "url": "https://living-toronto.onrender.com",
       "repo": "https://github.com/KVishal1012/living-toronto",
       "maintainers": [
-        {
-          "name": "Koushik Vishal Annamalai",
-          "github": "KVishal1012"
-        }
+        { "github": "KVishal1012", "name": "KVishal1012" }
       ],
-      "summary": "Toronto with live TTC buses and streetcars, flights into Pearson and Billy Bishop, ships on Lake Ontario, Bike Share docks and the CN Tower lit to tonight's schedule.",
+      "summary": "A live 3D miniature of Toronto driven by TTC transit, Bike Share, RESCU cameras, Lake Ontario gauges and Environment Canada.",
       "image": "https://living-toronto.onrender.com/media/social.jpg",
-      "added": "2026-12-18"
+      "added": "2026-12-15"
     },
     {
       "title": "Living Toronto",

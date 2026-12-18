@@ -8,6 +8,21 @@
   "added": "2026-12-04",
   "projects": [
     {
+      "title": "Living Stockholm",
+      "kind": "living",
+      "status": "live",
+      "url": "https://livingstockholm.com",
+      "maintainers": [
+        {
+          "name": "Fredrik Suter (Suter Studios)",
+          "github": "fredriksuter-cg"
+        }
+      ],
+      "summary": "A live 3D map of Stockholm with SL trains crossing Slussen, ferries passing Gamla stan and Baltic water levels from the gauge at Skeppsholmen.",
+      "image": "https://livingstockholm.com/media/social.jpg",
+      "added": "2026-12-14"
+    },
+    {
       "title": "Hus för hus",
       "kind": "related",
       "status": "live",
@@ -21,20 +36,6 @@
       "summary": "Every building in Stockholm in 3D, coloured by when it was built.",
       "image": "images/stockholm.jpg",
       "added": "2026-12-04"
-    },
-    {
-      "title": "Living Stockholm",
-      "kind": "living",
-      "status": "live",
-      "url": "https://livingstockholm.com",
-      "maintainers": [
-        {
-          "name": "Fredrik Suter"
-        }
-      ],
-      "summary": "Stockholm with live planes and ferries, SL buses and trains, rain radar, Baltic water levels, traffic speeds and lights that come on at dusk.",
-      "image": "https://livingstockholm.com/media/social.jpg",
-      "added": "2026-12-18"
     }
   ]
 }

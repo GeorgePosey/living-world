@@ -1,0 +1,28 @@
+{
+  "name": "Prague",
+  "place": "Prague, Czech Republic",
+  "country": "CZ",
+  "lat": 50.0755,
+  "lon": 14.4378,
+  "tz": "Europe/Prague",
+  "added": "2026-12-16",
+  "projects": [
+    {
+      "title": "Living Prague",
+      "kind": "living",
+      "status": "live",
+      "url": "https://prague.alaventus.com",
+      "repo": "https://github.com/HarryMtv/living-prague",
+      "maintainers": [
+        {
+          "name": "Alaventus team",
+          "github": "HarryMtv",
+          "url": "https://alaventus.com/"
+        }
+      ],
+      "summary": "A live 3D Prague with official IPR buildings, PID metro, trams, buses and departure boards, LKPR flights, Vltava gauges, rain radar, historical maps and EN/CS UI.",
+      "image": "images/prague.jpg",
+      "added": "2026-12-16"
+    }
+  ]
+}

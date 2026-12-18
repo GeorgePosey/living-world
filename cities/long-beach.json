@@ -1,0 +1,26 @@
+{
+  "name": "Long Beach",
+  "place": "California, United States",
+  "country": "US",
+  "lat": 33.7701,
+  "lon": -118.1937,
+  "tz": "America/Los_Angeles",
+  "added": "2026-12-14",
+  "projects": [
+    {
+      "title": "Living Long Beach",
+      "kind": "living",
+      "status": "live",
+      "url": "https://longbeach.voidmachine.org/",
+      "repo": "https://github.com/void-machine/living-boston",
+      "maintainers": [
+        {
+          "name": "Void Machine",
+          "url": "https://voidmachine.org/"
+        }
+      ],
+      "summary": "A live miniature of Long Beach, California: Long Beach Transit buses, ships, planes, tides, weather and sky moving on real data, built from a fork of Living Boston.",
+      "added": "2026-12-14"
+    }
+  ]
+}
