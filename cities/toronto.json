@@ -5,5 +5,19 @@
   "lat": 43.6532,
   "lon": -79.3832,
   "tz": "America/Toronto",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "projects": [
+    {
+      "title": "Living Toronto",
+      "kind": "living",
+      "status": "live",
+      "url": "https://living-toronto.onrender.com",
+      "repo": "https://github.com/KVishal1012/living-toronto",
+      "maintainers": [
+        { "github": "KVishal1012", "name": "KVishal1012" }
+      ],
+      "summary": "A live 3D miniature of Toronto driven by TTC transit, Bike Share, RESCU cameras, Lake Ontario gauges and Environment Canada.",
+      "added": "2026-12-15"
+    }
+  ]
 }
