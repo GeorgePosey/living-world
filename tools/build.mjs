@@ -13,7 +13,7 @@ const out = join(ROOT, 'dist'), SITE = 'https://world.pja.fyi', REPO = 'https://
 // where a new city begins: the code to fork, its guide to building another place, and where to ask
 const ENGINE = 'https://github.com/RealMithrandir/living-boston', GUIDE = ENGINE + '/blob/main/docs/NEW_CITY.md', TALK = ENGINE + '/discussions';
 const WHAT = 'Live miniatures of real places, built by different people from open data.';
-// who keeps the globe, and the one email signup on the page: a plain form, posted in a new tab so the globe stays
+// who keeps the globe, and the one email signup on the page: a plain form in its own panel, at #news, posted in a new tab so the globe stays
 const BY = { name: 'Philip Anderson', url: 'https://pja.fyi' };
 const NEWS = { action: 'https://buttondown.com/api/emails/embed-subscribe/pja', tag: 'living-world', label: "My newsletter: new places on the globe and what I'm building next.", note: 'Every few weeks. Unsubscribe any time.', credit: ['Powered by Buttondown', 'https://buttondown.com/refer/pja'] };
 rmSync(out, { recursive: true, force: true }); mkdirSync(out, { recursive: true });
@@ -81,7 +81,7 @@ ${shot ? `<meta name="image" property="og:image" content="${SITE}/img/social.jpg
 <p class="now" id="now"></p>
 <p class="cta"><a class="go" href="#start">Start a city</a> <a class="alt" href="${ADD}" rel="noopener">List a city</a></p>
 </header>
-<section id="start" aria-labelledby="start-h" hidden>
+<section id="start" class="panel" aria-labelledby="start-h" hidden>
 <a class="x" href="#" aria-label="Close">×</a>
 <p class="kick">Build your own</p>
 <h2 id="start-h" tabindex="-1">Start a city</h2>
@@ -102,13 +102,6 @@ ${group('wanted', 'Wanted')}
 <ul class="key"><li><i class="d" style="background:var(--acc)"></i>living city</li><li><i class="d" style="background:var(--cool)"></i>related project</li><li><i class="d" style="background:none;border:1.5px solid var(--acc)"></i>being built</li><li><i class="d" style="background:none;border:1.5px solid #dfe8f5b3"></i>wanted</li></ul>
 <div class="who">
 <p>Living World is by <a href="${e(BY.url)}" rel="author">${e(BY.name)}</a>. Each place is by the people named on it.</p>
-<form action="${e(NEWS.action)}" method="post" target="_blank">
-<label for="bd-email">${e(NEWS.label)}</label>
-<div><input type="email" name="email" id="bd-email" autocomplete="email" required>
-<input type="hidden" name="tag" value="${e(NEWS.tag)}">
-<input type="submit" value="Subscribe"></div>
-</form>
-<p class="small">${e(NEWS.note)} <a href="${e(NEWS.credit[1])}" rel="noopener">${e(NEWS.credit[0])}</a></p>
 </div>
 </nav>
 <aside id="card" aria-label="Place" aria-live="polite" hidden></aside>
@@ -116,10 +109,23 @@ ${group('wanted', 'Wanted')}
 <footer class="foot">
 <button id="b-list" type="button">${cities.length} places</button>
 <button id="b-amb" type="button" title="A slow tour of the live places (M)">Ambient</button>
+<a class="news" href="#news">Newsletter</a>
 <a class="more" href="cities.json">Data</a>
 <a class="more" href="${REPO}" rel="noopener">About</a>
 <a class="by" href="${e(BY.url)}" rel="author">by ${e(BY.name)}</a>
 </footer>
+<section id="news" class="panel" aria-labelledby="news-h" hidden>
+<a class="x" href="#" aria-label="Close">×</a>
+<p class="kick">By email</p>
+<h2 id="news-h" tabindex="-1">Newsletter</h2>
+<form class="sub" action="${e(NEWS.action)}" method="post" target="_blank">
+<label for="bd-email">${e(NEWS.label)}</label>
+<div><input type="email" name="email" id="bd-email" autocomplete="email" required>
+<input type="hidden" name="tag" value="${e(NEWS.tag)}">
+<input type="submit" value="Subscribe"></div>
+</form>
+<p class="small">${e(NEWS.note)} <a href="${e(NEWS.credit[1])}" rel="noopener">${e(NEWS.credit[0])}</a></p>
+</section>
 <p class="credit">Earth imagery: NASA Blue Marble and Black Marble</p>
 <script type="application/json" id="data">${data}</script>
 <script type="module" src="${v('globe.js')}"></script>
