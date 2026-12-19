@@ -15,7 +15,7 @@ const ENGINE = 'https://github.com/RealMithrandir/living-boston', GUIDE = ENGINE
 const WHAT = 'Live miniatures of real places, built by different people from open data.';
 // who keeps the globe, and the one email signup on the page: a plain form in its own panel, at #news, posted in a new tab so the globe stays
 const BY = { name: 'Philip Anderson', url: 'https://pja.fyi' };
-const NEWS = { action: 'https://buttondown.com/api/emails/embed-subscribe/pja', tag: 'living-world', label: "My newsletter: new places on the globe and what I'm building next.", note: 'Every few weeks. Unsubscribe any time.', credit: ['Powered by Buttondown', 'https://buttondown.com/refer/pja'] };
+const NEWS = { action: 'https://buttondown.com/api/emails/embed-subscribe/pja', tag: 'living-world', label: "New places on the globe and what I'm building next. Every few weeks.", note: 'Unsubscribe any time.', credit: ['Powered by Buttondown', 'https://buttondown.com/refer/pja'] };
 rmSync(out, { recursive: true, force: true }); mkdirSync(out, { recursive: true });
 cpSync(join(ROOT, 'site'), out, { recursive: true });
 if (existsSync(join(ROOT, 'images'))) cpSync(join(ROOT, 'images'), join(out, 'images'), { recursive: true, filter: (f) => !f.endsWith('.gitkeep') });
@@ -116,7 +116,7 @@ ${group('wanted', 'Wanted')}
 </footer>
 <section id="news" class="panel" aria-labelledby="news-h" hidden>
 <a class="x" href="#" aria-label="Close">×</a>
-<p class="kick">By email</p>
+<p class="kick">From ${e(BY.name)}</p>
 <h2 id="news-h" tabindex="-1">Newsletter</h2>
 <form class="sub" action="${e(NEWS.action)}" method="post" target="_blank">
 <label for="bd-email">${e(NEWS.label)}</label>
