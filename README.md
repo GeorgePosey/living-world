@@ -18,6 +18,8 @@ The Earth is lit the way it is right now: the daylight is where the sun is, and 
 a point on it. Gold is a living city, blue a related project, a ring one that is being built or wanted.
 
 - Click a place for its projects, its local time and a way in. Every place has its own address, like `world.pja.fyi/#dublin`.
+- **Start a city** opens the three steps to building your own, and **Newsletter** the email signup. Each has an address too:
+  `world.pja.fyi/#start` and `world.pja.fyi/#news`.
 - **Ambient** (or `M`) is a slow tour of the live places, for a screen you leave on. `world.pja.fyi/#ambient` starts in it.
 - Drag to turn, scroll or pinch to zoom, arrow keys to nudge. `?t=2026-06-21T18:00Z` shows another moment.
 
@@ -90,7 +92,8 @@ A living project is listed as live when:
 
 - the site is public and loads without an account,
 - it keeps the attribution its data needs (OpenStreetMap at the least) and says where its data comes from,
-- anything simulated is labeled as simulated, and
+- anything simulated is labeled as simulated,
+- if it is built from Living Boston's code, it keeps the "Part of Living World" credit that code shows, and
 - it does not claim to be affiliated with a transit agency, a government or a data provider unless it is.
 
 That is the whole bar. It does not have to be finished. A related project only needs a public site.
