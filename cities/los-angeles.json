@@ -10,14 +10,17 @@
     {
       "title": "Living Los Angeles",
       "kind": "living",
-      "status": "building",
+      "status": "live",
+      "url": "https://losangeles.ajgeo.org",
       "repo": "https://github.com/GeorgePosey/living-LA",
       "maintainers": [
         {
+          "name": "Alex Banh",
           "github": "GeorgePosey"
         }
       ],
       "summary": "A miniature Los Angeles that runs on the real city's data.",
+      "image": "images/los-angeles.jpg",
       "added": "2026-12-21"
     }
   ]
