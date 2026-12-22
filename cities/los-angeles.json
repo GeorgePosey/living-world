@@ -1,0 +1,24 @@
+{
+  "name": "Los Angeles",
+  "place": "California, United States",
+  "country": "US",
+  "lat": 34.0522,
+  "lon": -118.2437,
+  "tz": "America/Los_Angeles",
+  "added": "2026-12-21",
+  "projects": [
+    {
+      "title": "Living Los Angeles",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/GeorgePosey/living-LA",
+      "maintainers": [
+        {
+          "github": "GeorgePosey"
+        }
+      ],
+      "summary": "A miniature Los Angeles that runs on the real city's data.",
+      "added": "2026-12-21"
+    }
+  ]
+}
